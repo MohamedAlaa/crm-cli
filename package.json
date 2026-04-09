@@ -1,0 +1,14 @@
+{
+  "name": "crm-cli",
+  "version": "0.1.0",
+  "description": "A zero-dependency CLI CRM for small businesses, built for developers and AI agents",
+  "main": "bin/crm.js",
+  "bin": {
+    "crm": "./bin/crm.js"
+  },
+  "scripts": {
+    "start": "node bin/crm.js"
+  },
+  "keywords": ["crm", "cli", "sales", "contacts", "pipeline"],
+  "license": "MIT"
+}
